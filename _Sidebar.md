@@ -1,6 +1,6 @@
 [Página Principal](https://github.com/namengualm/LTAW-Practicas/wiki)
 
-## Documentación
+## Repositorio de Prácticas de la asginatura LTAW
 
 * Práctica 1
 * Práctica 2
