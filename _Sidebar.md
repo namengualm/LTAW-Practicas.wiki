@@ -1,4 +1,4 @@
-[Página Principal](https://github.com/namengualm/LTAW-Practicas)
+[Página Principal](https://github.com/namengualm/LTAW-Practicas/wiki)
 
 ## Documentación
 
