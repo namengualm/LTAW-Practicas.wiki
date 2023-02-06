@@ -1,5 +1,5 @@
 # Índice
-* Curriculum Vitae(CV)
+* Curriculum Vitae (CV)
 * Características del equipo
 * Enlaces
 * Licencias
