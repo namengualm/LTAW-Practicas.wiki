@@ -1,3 +1,6 @@
+![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/Imagen_portada.jpeg)
+
+
 # Índice
 * [Curriculum Vitae (CV)](https://github.com/namengualm/LTAW-Practicas/wiki/Home/_edit#curriculum-vitae-cv)
 * [Características del equipo](https://github.com/namengualm/LTAW-Practicas/wiki/Home/_edit#caracter%C3%ADsticas-del-equipo)
