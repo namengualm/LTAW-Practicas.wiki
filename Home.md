@@ -25,10 +25,10 @@
 
 ## Características del equipo
 
-*** MODELO 
-*** PROCESADOR
-*** RAM
-*** SISTEMA OPERATIVO
+|          |    MODELO  | PROCESADOR |  RAM | SISTEMA OPERATIVO | TARJETA GRÁFICA |
+| ---------|------------|------------|------|-------------------|-----------------|
+| Portátil | Asus F541U | Intel Core I7 - 7500U, up to 3.5GHz  | 12GB | Windows 10 |  Nvidia Geforce 920MX
+
 
 ## Enlaces
 ## Licencias
