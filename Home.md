@@ -5,20 +5,20 @@
 * [Licencias](https://github.com/namengualm/LTAW-Practicas/wiki/Home/_edit#licencias)
 
 ## Curriculum Vitae (CV)
-### DATOS PERSONALES
+#### DATOS PERSONALES
 * NOMBRE: Noelia Amengual
 * EDAD: 24 años (22/06/1998)
 * TELÉFONO: 987654321
 * EMAIL: n.amengual.2019@alumnos.urjc.es
-### FORMACIÓN ACADÉMICA
+#### FORMACIÓN ACADÉMICA
 * 2015 - 2017 Grado Medio en Técnico en Instalaciones de Telecomunicaciones
 * 2017 - 2019 Grado Superior en Realización de Proyectos Audiovisuales y Espectáculos 
 * 2019 - ... Grado en Ingeniería de Sistemas Audiovisuales y Multimedia 
-### IDIOMAS
+#### IDIOMAS
 * Castellano
 * Catalán 
 * Inglés
-### OTROS DATOS
+#### OTROS DATOS
 * Carnet de conducir 
 * Vehiculo propio
 
