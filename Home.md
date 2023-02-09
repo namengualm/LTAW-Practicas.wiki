@@ -34,12 +34,11 @@
 
 
 ## Enlaces
-[Universidad Rey Juan Carlos](https://www.urjc.es/)
-[Escuela Técnica Superior de Ingeniería de Telecomunicaciones](https://www.urjc.es/etsit)
-[Laboratorio Docente de la ETSIT](https://labs.etsit.urjc.es/)
-[Grado en Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
-[Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
-
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones](https://www.urjc.es/etsit)
+* [Laboratorio Docente de la ETSIT](https://labs.etsit.urjc.es/)
+* [Grado en Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+* [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
 
 ## Licencias
 
