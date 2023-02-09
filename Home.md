@@ -23,17 +23,23 @@
 * Inglés
 #### OTROS DATOS
 * Carnet de conducir 
-* Vehiculo propio
+* Vehículo propio
 
 
 ## Características del equipo
 
-|          |   MODELO  | PROCESADOR | RAM | SISTEMA OPERATIVO | TARJETA GRÁFICA |
+|   TIPO   |   MODELO  | PROCESADOR | RAM | SISTEMA OPERATIVO | TARJETA GRÁFICA |
 | ---------|------------|------------|------|-------------------|-----------------|
 | Portátil | Asus F541U | Intel Core I7 - 7500U, 3.5GHz | 12GB |   Windows 10 | Nvidia Geforce 920MX |
 
 
 ## Enlaces
+[Universidad Rey Juan Carlos](https://www.urjc.es/)
+[Escuela Técnica Superior de Ingeniería de Telecomunicaciones](https://www.urjc.es/etsit)
+[Laboratorio Docente de la ETSIT](https://labs.etsit.urjc.es/)
+[Grado en Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+[Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
+
 
 ## Licencias
 
