@@ -41,4 +41,4 @@
 * [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
 
 ## Licencias
-
+![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/attribution-share-alike-creative-commons-license.png)
