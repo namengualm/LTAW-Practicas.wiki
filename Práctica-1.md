@@ -1,4 +1,4 @@
-### Manual de Usuario
+# MANUAL DE USUARIO
 
 
-### Documentación Técnica
+# DOCUMENTACIÓN TÉCNICA 
