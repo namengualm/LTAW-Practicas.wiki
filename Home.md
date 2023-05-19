@@ -16,7 +16,7 @@
 #### FORMACIÓN ACADÉMICA
 * 2015 - 2017 Grado Medio en Técnico en Instalaciones de Telecomunicaciones
 * 2017 - 2019 Grado Superior en Realización de Proyectos Audiovisuales y Espectáculos 
-* 2019 - ... Grado en Ingeniería de Sistemas Audiovisuales y Multimedia 
+* 2019 - .... Grado en Ingeniería de Sistemas Audiovisuales y Multimedia 
 #### IDIOMAS
 * Castellano
 * Catalán 
