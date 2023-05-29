@@ -11,3 +11,6 @@
 ## DOCUMENTACIÓN TÉCNICA P3
 
 #### [ENLACE AL REPOSITORIO DE LA PRÁCTICA 3](https://github.com/namengualm/LTAW-Practicas/tree/main/P3)
+
+## Licencias
+![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/attribution-share-alike-creative-commons-license.png)
