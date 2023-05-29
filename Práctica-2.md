@@ -47,3 +47,6 @@ Otros archivos son los de estilo de cada una de las páginas:
  * selec.css (Pitiusas, Mallorca, Menorca)
 
 #### [ENLACE AL REPOSITORIO DE LA PRÁCTICA 2](https://github.com/namengualm/LTAW-Practicas/tree/main/P2)
+
+## Licencias
+![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/attribution-share-alike-creative-commons-license.png)
