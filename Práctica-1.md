@@ -6,8 +6,20 @@
 
 ## MANUAL DE USUARIO P1
 En la práctica 1 de la asignatura de Laboratorio de Tecnologías Audiovisuales en la Web, se hará la elaboración desde cero de una tienda virtual. Creando un servidor con una página web, su estilo...
-La tienda virtual incluirá un total de 4 productos. 
+La tienda consiste en la posible compra de un pack de viaje a la isla deseada dentro del archipiélago Balear.
+Dividido entre las Islas Pitiusas (Ibiza y Formentera), Mallorca o Menorca.
+La tienda virtual incluirá un total de 5 packs de viajes disponibles. 
+
+Para poder acceder a la tienda, debes tener instalado NodeJs y todos los archivos de la carpeta P1.
+En el terminar poner en escucha el Servidor: node tienda.js, a continuación en el navegador poner: http://localhost:9000/
+Puedes observar un apartado de Inicio, Servicios y Contactar. Por otro lado, seleccionando la isla deseada, se accederá a la página donde se encuentran los paquetes disponibles por cada isla y su posible compra. 
+Por el momento, aparecerá un error al tocar el botón de compra en alguno de los packs.
+
 
 ## DOCUMENTACIÓN TÉCNICA P1
 
 #### [ENLACE AL REPOSITORIO DE LA PRÁCTICA 1](https://github.com/namengualm/LTAW-Practicas/tree/main/P1)
+
+
+## Licencias
+![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/attribution-share-alike-creative-commons-license.png)
