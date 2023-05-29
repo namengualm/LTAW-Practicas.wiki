@@ -23,6 +23,7 @@ Para el acceso a la tienda virtual de Viajes Baleares, hay que poner en escucha 
 
 En él, declaramos los modulos HTTP, URL y FS, el puerto 9000. 
 Por otro lado la página de error, que aparece al pulsar el botón del carrito de compra.
+
 Los demás archivos son los Html de las páginas webs: 
  * tienda.html
  * error.html
@@ -31,6 +32,7 @@ Los demás archivos son los Html de las páginas webs:
  * pitiusas.html
  * mallorca.html
  * menorca.html
+
 Otros archivos son los de estilo de cada una de las páginas:
  * tienda.css (Inicio)
  * style.css (Servicios y Contactar)
