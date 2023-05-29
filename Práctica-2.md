@@ -6,7 +6,23 @@
 
 
 ## MANUAL DE USUARIO P2
+En la práctica 2 de la asignatura de Laboratorio de Tecnologías Audiovisuales en la Web, se hará la continuación de la tienda virtual de viajes. Con elservidor de la página web, sus estilos...
 
+La tienda consiste en la posible compra de un pack de viaje a la isla deseada dentro del archipiélago Balear.
+Dividido entre las Islas Pitiusas (Ibiza y Formentera), Mallorca o Menorca.
+La tienda virtual incluirá un total de 5 packs de viajes disponibles. 
+
+Para poder acceder a la tienda, debes tener instalado NodeJs y todos los archivos de la carpeta P1.
+En el terminar poner en escucha el Servidor: node tienda.js, a continuación en el navegador poner: http://localhost:9000/
+
+Puedes observar un apartado de Inicio, Servicios y Contactar; y por otro lado, seleccionando la isla deseada, se accederá a la página donde se encuentran los paquetes disponibles por cada isla y su posible compra. 
+Por el momento, aparecerá un error al tocar el botón de compra en alguno de los packs.
+
+En la página principal se ha añadido una caja de busqueda y dos botones más. 
+ * Nuevo Usuario
+ * Inicio Sesión
+
+Cada uno de los botones te dirije a una nueva pagina web, donde en una puedes registrarte y en otra iniciar sesión. 
 
 ## DOCUMENTACIÓN TÉCNICA P2
 
