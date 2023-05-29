@@ -19,9 +19,24 @@ Por el momento, aparecerá un error al tocar el botón de compra en alguno de lo
 
 
 ## DOCUMENTACIÓN TÉCNICA P1
+Para el acceso a la tienda virtual de Viajes Baleares, hay que poner en escucha el Servidor Web a través de NodeJs. Dicho servidor está implantado en el archivo "tienda.js" 
+
+En él, declaramos los modulos HTTP, URL y FS, el puerto 9000. 
+Por otro lado la página de error, que aparece al pulsar el botón del carrito de compra.
+Los demás archivos son los Html de las páginas webs: 
+ · tienda.html
+ · error.html
+ · servicio.html
+ · contactar.html
+ · pitiusas.html
+ · mallorca.html
+ · menorca.html
+Otros archivos son los de estilo de cada una de las páginas:
+ · tienda.css (Inicio)
+ · style.css (Servicios y Contactar)
+ · selec.css (Pitiusas, Mallorca, Menorca)
 
 #### [ENLACE AL REPOSITORIO DE LA PRÁCTICA 1](https://github.com/namengualm/LTAW-Practicas/tree/main/P1)
-
 
 ## Licencias
 ![](https://github.com/namengualm/LTAW-Practicas/raw/main/P0/WIKI%20-%20P0/attribution-share-alike-creative-commons-license.png)
