@@ -1,3 +1,10 @@
+# Índice
+* [Manuel de Usuario](https://github.com/namengualm/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario-p3)
+* [Documentación Técnica](https://github.com/namengualm/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#documentaci%C3%B3n-t%C3%A9cnica-p3)
+* [Enlace Repositorio P3](https://github.com/namengualm/LTAW-Practicas/tree/main/P3)
+
+
+
 ## MANUAL DE USUARIO P3
 
 
